@@ -99,7 +99,6 @@ def f_Lotka(x,t):
     z[0] = x[0] * (alpha - beta * x[1])
     z[1] = x[1] * (delta * x[0] - gamma)
 
-    ## WRITE HERE THE FUNCTION FOR THE EQUATION ABOVE
     
     return z
 
@@ -168,7 +167,7 @@ def lin_diff(dt, N_iter):
     plt.show()
 
 def main():
-    #phase_plot(dt=0.1, N_iter=1000)
+    phase_plot(dt=0.1, N_iter=1000)
     lin_diff(dt=0.1, N_iter = 1000)
 
 
